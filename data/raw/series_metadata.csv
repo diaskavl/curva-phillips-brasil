@@ -1,0 +1,7 @@
+﻿name,source,code,frequency,unit,url
+ipca_index,IBGE/SIDRA,tabela 1737; variável 2266,mensal,índice dez/1993=100,https://apisidra.ibge.gov.br/values/t/1737/n1/1/v/2266
+unemployment_rate,IBGE/SIDRA,tabela/variável 4099,trimestral,%,https://apisidra.ibge.gov.br/values/t/4099/n1/1/v/4099
+gdp_sa_index,IBGE/SIDRA,tabela 1621; variável 584; categoria 90707,trimestral,índice 1995=100,https://apisidra.ibge.gov.br/values/t/1621/n1/1/v/584/c11255/90707
+expected_ipca_12m,BCB/Focus OData,ExpectativasMercadoInflacao12Meses; IPCA; N; base 0; Mediana,diária,%,https://olinda.bcb.gov.br/olinda/servico/Expectativas/versao/v1/odata/ExpectativasMercadoInflacao12Meses
+exchange_rate,BCB/SGS,1,diária,R$/US$,https://api.bcb.gov.br/dados/serie/bcdata.sgs.1/dados
+monitored_inflation_yoy,BCB/SGS,4449,mensal,%,https://api.bcb.gov.br/dados/serie/bcdata.sgs.4449/dados
