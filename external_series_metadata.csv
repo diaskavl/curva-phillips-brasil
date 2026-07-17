@@ -1,0 +1,4 @@
+name,source,code,frequency,unit,url,retrieved_at
+brent_usd_bbl,World Bank Pink Sheet,"Crude oil, Brent",monthly,US$/barrel,https://www.worldbank.org/en/research/commodity-markets,2026-07-15
+agriculture_index,World Bank Pink Sheet,Agriculture index,monthly,index 2010=100,https://www.worldbank.org/en/research/commodity-markets,2026-07-15
+us_cpi_index,U.S. BLS via FRED,CPIAUCSL,monthly,index 1982-1984=100,https://fred.stlouisfed.org/series/CPIAUCSL,2026-07-15
