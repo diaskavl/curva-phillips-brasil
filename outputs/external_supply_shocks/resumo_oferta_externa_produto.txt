@@ -1,0 +1,30 @@
+                            OLS Regression Results                            
+==============================================================================
+Dep. Variable:          inflation_yoy   R-squared:                       0.839
+Model:                            OLS   Adj. R-squared:                  0.819
+Method:                 Least Squares   F-statistic:                     45.16
+Date:                Wed, 15 Jul 2026   Prob (F-statistic):           2.66e-18
+Time:                        20:36:08   Log-Likelihood:                -76.847
+No. Observations:                  56   AIC:                             167.7
+Df Residuals:                      49   BIC:                             181.9
+Df Model:                           6                                         
+Covariance Type:                  HAC                                         
+==========================================================================================
+                             coef    std err          t      P>|t|      [0.025      0.975]
+------------------------------------------------------------------------------------------
+const                     -0.0985      0.629     -0.157      0.876      -1.363       1.166
+inflation_lag1             0.7839      0.163      4.795      0.000       0.455       1.112
+expected_ipca_12m_lag1     0.3858      0.239      1.611      0.114      -0.095       0.867
+output_gap                 0.1339      0.059      2.273      0.027       0.016       0.252
+brent_yoy                 -0.0035      0.007     -0.477      0.636      -0.018       0.011
+us_inflation_yoy          -0.2233      0.124     -1.806      0.077      -0.472       0.025
+agriculture_index_yoy      0.0906      0.023      3.865      0.000       0.043       0.138
+==============================================================================
+Omnibus:                        3.485   Durbin-Watson:                   1.661
+Prob(Omnibus):                  0.175   Jarque-Bera (JB):                3.345
+Skew:                           0.067   Prob(JB):                        0.188
+Kurtosis:                       4.190   Cond. No.                         252.
+==============================================================================
+
+Notes:
+[1] Standard Errors are heteroscedasticity and autocorrelation robust (HAC) using 4 lags and with small sample correction
